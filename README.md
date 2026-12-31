@@ -43,3 +43,10 @@ For projects without public source code, see [my portfolio](https://iharsh.dev) 
 Open to entry-level software engineering, full-stack development, and applied AI opportunities.
 
 **[Portfolio →](https://iharsh.dev)** · **[Connect on LinkedIn →](https://www.linkedin.com/in/notharsh/)**
+
+
+## Linebraid Studio
+
+I recently launched [Linebraid Studio](https://linebraid.com/), focused on responsive business websites, frontend development and practical web applications. The [Insights](https://linebraid.com/insights/) section shares useful web development and technology updates.
+
+Open to project enquiries and developer/design collaborations alongside my software engineering interests.
